@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form th:action="@{/register/step2}" th:object="${sellerForm}" method="post">
+  <input type="text" th:field="*{shopName}" placeholder="Tên gian hàng">
+  <input type="text" th:field="*{shopAddress}" placeholder="Địa chỉ gian hàng">
+  <input type="text" th:field="*{businessType}" placeholder="Loại hình kinh doanh">
+  <button type="submit">Tiếp</button>
+</form>
+</body>
+</html>
